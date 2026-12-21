@@ -266,6 +266,7 @@ export function Hero() {
               </a>
               <a
                 href={personalInfo.resume}
+                download="Anil-Shrestha-Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-md border border-border bg-surface px-5 py-3 text-sm font-medium transition-colors hover:bg-muted"

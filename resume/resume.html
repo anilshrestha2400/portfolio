@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<!--
+  Source for public/resume.pdf.
+  Edit this file, then run:  npm run resume
+  (Prints this page to A4 PDF with Google Chrome.)
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Anil Shrestha — Resume</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --ink: #18181b;
+    --muted: #52525b;
+    --faint: #71717a;
+    --line: #e4e4e7;
+    --accent: #4f46e5;
+  }
+  html, body {
+    font-family: "Inter", -apple-system, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    font-size: 9.3pt;
+    line-height: 1.36;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page { width: 210mm; padding: 10mm 14mm 6mm; }
+  a { color: inherit; text-decoration: none; }
+
+  /* Header */
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px;
+           padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
+  h1 { font-size: 22pt; font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; }
+  .role { margin-top: 4px; font-size: 11pt; font-weight: 600; color: var(--accent); }
+  .contact { text-align: right; font-size: 8.8pt; color: var(--muted); line-height: 1.6; }
+  .contact a:hover { color: var(--accent); }
+
+  /* Sections */
+  section { margin-top: 10px; }
+  h2 { font-size: 8.4pt; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+       color: var(--accent); margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+  .summary { color: var(--muted); }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: 105px 1fr; row-gap: 2px; column-gap: 10px; }
+  .skills dt { font-weight: 600; }
+  .skills dd { color: var(--muted); }
+
+  /* Jobs */
+  .job { margin-top: 7px; break-inside: avoid; }
+  .job:first-of-type { margin-top: 2px; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .job-title { font-weight: 700; font-size: 10.2pt; }
+  .job-title span { font-weight: 500; color: var(--muted); }
+  .job-date { font-size: 8.8pt; color: var(--faint); white-space: nowrap; }
+  .job-meta { font-size: 8.6pt; color: var(--faint); margin-top: 1px; }
+  ul { margin-top: 4px; padding-left: 14px; }
+  li { margin-top: 1px; color: #27272a; }
+  li::marker { color: var(--accent); }
+  li b { color: var(--ink); font-weight: 600; }
+  .stack { margin-top: 4px; font-size: 8.4pt; color: var(--faint); }
+  .stack b { color: var(--muted); font-weight: 600; }
+
+  /* Projects */
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 18px; }
+  .projects div { font-size: 9pt; }
+  .projects b { font-weight: 600; }
+  .projects a { color: var(--accent); font-size: 8.4pt; }
+  .projects span { color: var(--muted); }
+
+  /* Education */
+  .edu { display: flex; justify-content: space-between; align-items: baseline; }
+  .edu-note { margin-top: 2px; color: var(--muted); font-size: 9pt; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div>
+      <h1>Anil Shrestha</h1>
+      <p class="role">Full Stack Developer · React, Next.js, TypeScript</p>
+    </div>
+    <div class="contact">
+      <div><a href="mailto:anilcrest2400@gmail.com">anilcrest2400@gmail.com</a></div>
+      <div><a href="https://www.linkedin.com/in/anil-shrestha-9077471a7/">linkedin.com/in/anil-shrestha-9077471a7</a></div>
+      <div><a href="https://github.com/anilshrestha2400">github.com/anilshrestha2400</a></div>
+      <div>Bhaktapur, Nepal · Open to remote</div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p class="summary">
+      Frontend-focused full stack developer with 5+ years of experience in React, Next.js, TypeScript and Node.js.
+      Currently building product UI for a US-based team at A5 SYNC. Shipped 15 live products and client sites —
+      SaaS, e-commerce, booking and community platforms — for clients in the US, Australia, South Africa, Qatar
+      and Nepal, with a focus on performance, accessibility and maintainable code.
+    </p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Languages</dt><dd>TypeScript, JavaScript, HTML, CSS / Sass, SQL</dd>
+      <dt>Frontend</dt><dd>React, Next.js, Redux, Tailwind CSS, Framer Motion, Bootstrap, responsive &amp; accessible UI</dd>
+      <dt>Backend &amp; data</dt><dd>Node.js, Express, REST APIs, MySQL, payment gateways (PayFast and others)</dd>
+      <dt>AI</dt><dd>OpenAI API, LLM chat &amp; streaming, prompt design</dd>
+      <dt>Tools</dt><dd>Git &amp; GitHub, VS Code, Postman, Figma, Vercel, Agile / Scrum</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="job">
+      <div class="job-head">
+        <p class="job-title">Frontend Developer <span>· A5 SYNC</span></p>
+        <p class="job-date">Mar 2025 – Present</p>
+      </div>
+      <p class="job-meta">United States · Remote</p>
+      <ul>
+        <li>Building the frontend of <b>Provizo</b>, an AI sales platform for MSPs and IT resellers, with agent-driven flows for quoting, deal registration, payments, procurement and renewals, shipping end to end with a US-based remote team.</li>
+        <li>Developed the <b>A5 IT</b> website for an enterprise IT reseller serving government and Fortune 500 clients, with category browsing, Apple reseller pages, product search and quote requests.</li>
+        <li>Built the <b>A5 IT online shop</b>: a 500+ product B2B catalogue with category, brand and condition filters, cart, quote requests and order tracking.</li>
+      </ul>
+      <p class="stack"><b>Stack:</b> Next.js, React, TypeScript, Tailwind CSS, REST APIs</p>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <p class="job-title">Frontend Developer <span>· Reflex IT Solution Pvt. Ltd.</span></p>
+        <p class="job-date">Jan 2023 – Mar 2025</p>
+      </div>
+      <p class="job-meta">Kathmandu, Nepal · On-site</p>
+      <ul>
+        <li>Built <b>Esquire</b>, a South African e-commerce platform with product management, cart and payment-gateway checkout.</li>
+        <li>Developed <b>Gahana Stores</b> and <b>Suit Studio Nepal</b>: jewellery and custom-suit storefronts with inventory, size customisation and order management.</li>
+        <li>Built <b>One Fork</b> (Australian restaurant: menus, catering, events, online table reservations) and the <b>Kusum Airport Hotel</b> site with a room-availability widget.</li>
+        <li>Built <b>Yamburi</b>, a South African web agency site with pricing plans, quote requests and PayFast checkout, taking projects from client requirements through deployment.</li>
+      </ul>
+      <p class="stack"><b>Stack:</b> React, Next.js, Node.js, TypeScript, MySQL</p>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <p class="job-title">Full Stack Developer <span>· Freelance</span></p>
+        <p class="job-date">Alongside full-time roles</p>
+      </div>
+      <p class="job-meta">Remote · Clients in Nepal, Qatar and abroad</p>
+      <ul>
+        <li>Built <b>SimpleStorage</b>, a self-storage management SaaS with leases, payments, a branded booking website, a tenant app and an AI assistant.</li>
+        <li>Developed <b>Mobilemandu</b>, an electronics e-commerce store in Nepal with category and brand browsing, vouchers and EMI options.</li>
+        <li>Built the <b>Tamang Samaj Qatar</b> community platform (membership cards, sign-up, news, events) and <b>Courier Direct</b>, a courier platform with real-time tracking and notifications.</li>
+      </ul>
+      <p class="stack"><b>Stack:</b> Next.js, React, TypeScript, Node.js, Tailwind CSS</p>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <p class="job-title">Frontend Developer <span>· Bisava Technology</span></p>
+        <p class="job-date">Nov 2021 – Dec 2022</p>
+      </div>
+      <p class="job-meta">Kathmandu, Nepal</p>
+      <ul>
+        <li>Built the <b>Avani Nepal</b> skincare storefront (shop-by-concern filters, cart, customer login) and the <b>Shiva Travels</b> tour agency site, with reusable UI components in an Agile team.</li>
+      </ul>
+      <p class="stack"><b>Stack:</b> JavaScript, HTML5, CSS3, jQuery, Bootstrap</p>
+    </div>
+  </section>
+
+
+  <section>
+    <h2>Education</h2>
+    <div class="edu">
+      <p class="job-title">Bachelor of Computer Application (BCA) <span>· Samriddhi College, Bhaktapur</span></p>
+      <p class="job-date">2018 – 2022</p>
+    </div>
+    <p class="edu-note">Coursework: data structures &amp; algorithms, database management, web technologies, software engineering, system analysis &amp; design.</p>
+  </section>
+
+</div>
+</body>
+</html>

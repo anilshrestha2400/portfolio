@@ -309,7 +309,8 @@ export function Footer() {
               </a>
             </li>
             <li>
-              <a href={personalInfo.resume} target="_blank" rel="noopener noreferrer" className="text-muted-foreground transition-colors hover:text-foreground">
+              <a href={personalInfo.resume}
+                download="Anil-Shrestha-Resume.pdf" target="_blank" rel="noopener noreferrer" className="text-muted-foreground transition-colors hover:text-foreground">
                 Resume
               </a>
             </li>

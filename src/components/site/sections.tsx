@@ -85,6 +85,7 @@ export function ExperienceSection() {
           </div>
           <a
             href={personalInfo.resume}
+                download="Anil-Shrestha-Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-accent hover:underline underline-offset-4"
