@@ -219,8 +219,11 @@ export function Hero() {
               Hi, I&apos;m {personalInfo.name} 👋
             </p>
             <h1 className="mt-3 text-4xl font-semibold leading-[1.12] tracking-tight sm:text-5xl lg:text-[3.4rem]">
-              I design &amp; build
-              <span className="relative block h-[1.2em] overflow-hidden">
+              I design &amp; build{" "}
+              <span className="sr-only">
+                SaaS products, e-commerce stores, booking platforms and AI-powered features{" "}
+              </span>
+              <span aria-hidden="true" className="relative block h-[1.2em] overflow-hidden">
                 <span
                   className="flex flex-col transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"
                   style={{ transform: `translateY(-${wordIndex * 1.2}em)` }}
@@ -228,7 +231,6 @@ export function Hero() {
                   {rotatingWords.map((w, i) => (
                     <span
                       key={w}
-                      aria-hidden={i !== wordIndex || undefined}
                       className="block h-[1.2em] whitespace-nowrap bg-gradient-to-r from-accent via-fuchsia-500 to-sky-500 bg-clip-text text-transparent"
                     >
                       {w}
