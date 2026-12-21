@@ -35,7 +35,7 @@ const codeLines: Token[][] = [
   [["  name", P], [": ", D], ['"Anil Shrestha"', S], [",", D]],
   [["  role", P], [": ", D], ['"Full Stack Developer"', S], [",", D]],
   [["  stack", P], [": [", D], ['"Next.js"', S], [", ", D], ['"React"', S], [", ", D], ['"TS"', S], [", ", D], ['"Node"', S], ["],", D]],
-  [["  shipped", P], [": ", D], ["15", N], [",", D], ["  // live products", C]],
+  [["  shipped", P], [": ", D], ["18", N], [",", D], ["  // live products", C]],
   [["  experience", P], [": ", D], ['"5+ years"', S], [",", D]],
   [["  openTo", P], [": [", D], ['"remote"', S], [", ", D], ['"freelance"', S], ["],", D]],
   [["};", D]],

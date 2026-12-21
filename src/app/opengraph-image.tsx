@@ -8,7 +8,7 @@ export const contentType = "image/png";
 const stack = ["React", "Next.js", "TypeScript", "Node.js", "AI"];
 const facts = [
   { value: "5+", label: "years" },
-  { value: "15", label: "products shipped" },
+  { value: "18", label: "products shipped" },
   { value: "Remote", label: "worldwide" },
 ];
 

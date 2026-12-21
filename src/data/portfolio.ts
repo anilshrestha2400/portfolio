@@ -62,7 +62,7 @@ export const skillGroups: SkillGroup[] = [
 export const stats: Stat[] = [
   { value: "5+", label: "years shipping production web apps" },
   { value: "3", label: "product teams, local and US-remote" },
-  { value: "15", label: "live products & client sites shipped" },
+  { value: "18", label: "live products & client sites shipped" },
   { value: "100%", label: "TypeScript on new work" },
 ];
 
@@ -136,6 +136,7 @@ export const experiences: Experience[] = [
       "Developed Mobilemandu, an electronics e-commerce store in Nepal with category and brand browsing, vouchers and EMI options.",
       "Built the Tamang Samaj Qatar community platform with membership card tracking, member sign-up, news, events and documents.",
       "Delivered Courier Direct, a courier service platform with real-time tracking, delivery management and customer notifications.",
+      "Built Prestige Journal, a bilingual Nepali news portal, the Royal International Overseas site for a foreign employment agency (job listings, applications, English/Korean), and a bilingual site for Campaign for Change Nepal, an intersex rights organisation.",
     ],
     technologies: ["Next.js", "React", "TypeScript", "Node.js", "Tailwind CSS"],
     projectIds: [
@@ -143,6 +144,9 @@ export const experiences: Experience[] = [
       "mobilemandu",
       "tamang-samaj-qatar",
       "courier-direct",
+      "royal-international",
+      "prestige-journal",
+      "cfc-nepal",
     ],
   },
   {
@@ -283,6 +287,42 @@ export const projects: Project[] = [
     liveUrl: "https://courierdirect.com/",
     featured: true,
     category: "Logistics",
+  },
+  {
+    id: "royal-international",
+    title: "Royal International Overseas",
+    description: "Foreign employment agency website",
+    longDescription:
+      "Website for a Nepal-based foreign employment agency with job listings, online applications, client and certification pages, and English/Korean language switching.",
+    technologies: ["Next.js", "React", "Tailwind CSS"],
+    image: "/images/projects/royal-international.png",
+    liveUrl: "https://royalinternationaloverseas.com/",
+    featured: true,
+    category: "Business",
+  },
+  {
+    id: "prestige-journal",
+    title: "Prestige Journal",
+    description: "Bilingual Nepali news portal",
+    longDescription:
+      "News and media portal in Nepali and English with category sections, opinion columns, author profiles, Nepali-calendar dates and live weather.",
+    technologies: ["React", "Vite", "TypeScript"],
+    image: "/images/projects/prestige-journal.png",
+    liveUrl: "https://prestigejournalmedia.com/",
+    featured: true,
+    category: "Media",
+  },
+  {
+    id: "cfc-nepal",
+    title: "Campaign for Change Nepal",
+    description: "Intersex rights organisation website",
+    longDescription:
+      "Bilingual (English/Nepali) website for an intersex rights organisation, with resources, reports, articles, events, team pages and a support/donation flow.",
+    technologies: ["PHP", "Bootstrap", "jQuery"],
+    image: "/images/projects/cfc-nepal.png",
+    liveUrl: "https://intersexnepal.org/",
+    featured: true,
+    category: "Community",
   },
   {
     id: "onefork",

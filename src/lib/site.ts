@@ -18,6 +18,6 @@ export const SITE_URL = resolveSiteUrl();
 export const SITE_TITLE = `${personalInfo.name} — ${personalInfo.title}`;
 
 export const SITE_DESCRIPTION =
-  "Frontend-focused full stack developer with 5+ years building fast, accessible web products with React, Next.js, TypeScript and Node.js. 15 live products shipped — SaaS, e-commerce and booking platforms. Open to remote roles.";
+  "Frontend-focused full stack developer with 5+ years building fast, accessible web products with React, Next.js, TypeScript and Node.js. 18 live products shipped — SaaS, e-commerce and booking platforms. Open to remote roles.";
 
 export const SAME_AS = [contactInfo.linkedin, contactInfo.github];

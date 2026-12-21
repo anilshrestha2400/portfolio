@@ -17,6 +17,7 @@ export type ProjectCategory =
   | "Hospitality"
   | "Community"
   | "Logistics"
+  | "Media"
   | "Business";
 
 export interface Experience {
