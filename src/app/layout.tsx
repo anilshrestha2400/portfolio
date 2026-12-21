@@ -1,70 +1,54 @@
 import type { Metadata } from "next";
-import { Bangers, Geist, Geist_Mono, Oswald } from "next/font/google";
+import { Inter, JetBrains_Mono } from "next/font/google";
+import { ThemeProvider } from "@/components/ui/theme-provider";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
+const jetbrains = JetBrains_Mono({
+  variable: "--font-jetbrains",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-const bangers = Bangers({
-  weight: "400",
-  variable: "--font-bangers",
-  subsets: ["latin"],
-});
-
-const oswald = Oswald({
-  variable: "--font-oswald",
-  subsets: ["latin"],
-});
+const description =
+  "Anil Shrestha is a frontend-focused full stack developer building fast, accessible web products with React, Next.js, TypeScript and Node.js.";
 
 export const metadata: Metadata = {
-  title: "Anil Shrestha - Full Stack Developer",
-  description:
-    "Passionate Full Stack Developer specializing in React.js, Node.js, and TypeScript. Building modern web applications with attention to detail and user experience.",
+  title: "Anil Shrestha — Full Stack Developer",
+  description,
   keywords: [
-    "Full Stack Developer",
-    "React.js",
-    "Node.js",
-    "TypeScript",
-    "Web Development",
     "Anil Shrestha",
+    "Full Stack Developer",
+    "Frontend Developer",
+    "React",
+    "Next.js",
+    "TypeScript",
+    "Nepal",
   ],
   authors: [{ name: "Anil Shrestha" }],
   creator: "Anil Shrestha",
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://anilshrestha.dev",
-    title: "Anil Shrestha - Full Stack Developer",
-    description:
-      "Passionate Full Stack Developer specializing in React.js, Node.js, and TypeScript.",
-    siteName: "Anil Shrestha Portfolio",
+    title: "Anil Shrestha — Full Stack Developer",
+    description,
+    siteName: "Anil Shrestha",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Anil Shrestha - Full Stack Developer",
-    description:
-      "Passionate Full Stack Developer specializing in React.js, Node.js, and TypeScript.",
+    title: "Anil Shrestha — Full Stack Developer",
+    description,
   },
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className="dark" suppressHydrationWarning>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} ${bangers.variable} ${oswald.variable} antialiased`}
-      >
-        {children}
+    <html lang="en" suppressHydrationWarning>
+      <body className={`${inter.variable} ${jetbrains.variable}`}>
+        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false}>
+          {children}
+        </ThemeProvider>
       </body>
     </html>
   );
